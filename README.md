@@ -215,9 +215,6 @@ Hiring for a **Cloud / DevOps** role? I'd love to talk.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=oriz1303&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="GitHub stats" height="160" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oriz1303&layout=compact&theme=dark&hide_border=true" alt="Top languages" height="160" />
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:FF9900&height=100&section=footer" alt="footer" width="100%" />
 
 </div>

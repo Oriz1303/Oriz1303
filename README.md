@@ -168,7 +168,7 @@ AI is part of how I build and ship infrastructure, not an add-on.
 | Area | How I use it |
 |------|--------------|
 | 🧠 **AI-assisted engineering** | Claude Code with custom agents, hooks and MCP servers (Terraform, AWS docs, AWS pricing) to write, review and validate infrastructure code faster and safer |
-| 🚀 **Deploying GenAI workloads** | Running LLM-backed services (OpenAI / Azure OpenAI) on Kubernetes with API keys kept in AWS Secrets Manager and External Secrets |
+| 🚀 **Deploying GenAI workloads** | Running LLM-backed services (OpenAI) on Kubernetes with API keys kept in AWS Secrets Manager and External Secrets |
 | ☁️ **AI on AWS** | Exploring **Amazon Bedrock**: managed foundation models, IAM-based access and cost-aware deployment |
 | 🛡️ **Guardrails** | Automated checks (Checkov, Trivy, safety hooks) so AI-generated changes still meet security rules |
 

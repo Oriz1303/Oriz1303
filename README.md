@@ -40,7 +40,6 @@
 | **🧰 Core skills** | AWS · Terraform · Kubernetes (EKS) · Helm · ArgoCD · GitHub Actions / GitLab CI · Prometheus / Grafana |
 | **🔐 Strengths** | Infrastructure as Code, GitOps, CI/CD, DevSecOps (SonarQube), VPN and secure access, cost-aware design |
 | **🤖 Also** | AI-assisted engineering, Amazon Bedrock |
-| **🌎 Collaboration** | 2 years working directly with a US-based Product Manager |
 | **🗣️ Languages** | Vietnamese, English |
 | **📬 Open to** | DevOps / Cloud Engineer roles |
 
